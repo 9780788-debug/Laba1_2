@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laba1_2/Laba1_2.csproj" />
+  <Project Path="Laba1_2cpp/Laba1_2cpp.vcxproj" Id="231077a1-79b6-400c-ac82-96f1dac3b6dd" />
+</Solution>
